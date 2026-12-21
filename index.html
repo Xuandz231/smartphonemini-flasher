@@ -30,13 +30,19 @@
   #driver ul { margin:6px 0; }
   a { color:var(--acc); }
   .foot { color:var(--dim); font-size:13px; text-align:center; margin-top:28px; }
+  .ver { display:flex; gap:10px; align-items:flex-start; color:var(--txt); font-size:15px; margin:0; padding:10px 12px; border:1px solid var(--line); border-radius:10px; margin-bottom:8px; }
+  .ver:has(input:checked) { border-color:var(--acc); background:#1b2436; }
+  .ver input { margin-top:4px; }
+  .ver small { color:var(--dim); } .ver .note { color:#c9cfda; white-space:pre-line; }
+  .tag { font-size:12px; padding:1px 8px; border-radius:20px; background:#26324a; color:#9cc0ff; margin-left:4px; }
+  .tag.full { background:#3a2a12; color:#ffc46b; }
   details summary { cursor:pointer; color:var(--dim); font-size:14px; }
 </style>
 </head>
 <body>
 <main>
   <h1>SMARTPHONEMINI</h1>
-  <p class="sub">Nạp firmware cho mạch ES3C28P (ESP32-S3, 16 MB) ngay trên trình duyệt · phiên bản <b id="ver"></b></p>
+  <p class="sub">Nạp firmware cho mạch ES3C28P (ESP32-S3, 16 MB) ngay trên trình duyệt</p>
 
   <div class="card" id="nosupport" hidden>
     <h2>Trình duyệt này không nạp được</h2>
@@ -54,6 +60,12 @@
   </div>
 
   <div class="card">
+    <h2>Chọn phiên bản</h2>
+    <div id="versions"><p class="status">Đang tải danh sách...</p></div>
+  </div>
+
+  <div class="card">
+    <p style="margin:0 0 12px;color:var(--dim)">Sẽ nạp: <b id="ver" style="color:var(--txt)">-</b></p>
     <div class="row">
       <button class="btn" id="go">Kết nối và nạp</button>
       <button class="btn ghost small" id="help">Không thấy cổng?</button>

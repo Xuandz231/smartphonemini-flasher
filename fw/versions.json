@@ -1,6 +1,18 @@
 {
  "versions": [
   {
+   "id": "ban-day-du-v1-0-0-2612211435",
+   "name": "Bản đầy đủ v1.0.0",
+   "note": "Hỗ trợ full tính năng đã được demo trên video, và sẽ được update dài dài cho mọi người.",
+   "kind": "lite",
+   "ver": "1.0.1",
+   "date": "21/12/2026",
+   "size": 4507706,
+   "file": "fw/92d9f0dae78b.dat",
+   "key": "0c429ecf77b20babcd80e36bc562948be3f03bb4024b07e3c4ae8e45fd84194f",
+   "sha": "577299eb7c271417cf73559d996fc53a024c1d288c9957d5621b08636ccd9ae5"
+  },
+  {
    "id": "ban-rut-gon-v1-0-1-2612211126",
    "name": "Bản rút gọn v1.0.0",
    "note": "Bản phát hành đầu tiên: giao diện, app cơ bản, game, J2ME, YouTube, trợ lý giọng nói.",

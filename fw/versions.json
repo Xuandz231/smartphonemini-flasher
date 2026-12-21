@@ -1,6 +1,18 @@
 {
  "versions": [
   {
+   "id": "ban-rut-gon-v1-0-1-2612211126",
+   "name": "Bản rút gọn v1.0.1",
+   "note": "Thêm mục Ủng hộ tác giả trong Cài đặt; bỏ nhãn FPS trên màn hình.",
+   "kind": "lite",
+   "ver": "1.0.1",
+   "date": "21/12/2026",
+   "size": 4290682,
+   "file": "fw/01dcafcb35f7.dat",
+   "key": "c2793657c8b75cc9996eb4dea00bf7ad50522db4866d7ba454bee9edfbcaf89c",
+   "sha": "c752a84dd5e4c799fdd97e614ca140c3204cda76680b4d66314775a0cdc59ec7"
+  },
+  {
    "id": "ban-rut-gon-v1-0-0-2612211040",
    "name": "Bản rút gọn v1.0.0",
    "note": "Bản phát hành đầu tiên: giao diện, app cơ bản, game, J2ME, YouTube, trợ lý giọng nói.",

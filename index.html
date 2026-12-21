@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMARTPHONEMINI - Nạp firmware</title>
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --line:#2a2f3a; --txt:#e8eaf0; --dim:#9aa3b2; --acc:#4f8cff; --ok:#3ecf8e; --err:#ff6b6b; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:32px 18px 60px; }
+  h1 { font-size:26px; margin:0 0 4px; letter-spacing:.2px; }
+  .sub { color:var(--dim); margin:0 0 24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; margin-bottom:16px; }
+  .card h2 { font-size:16px; margin:0 0 10px; }
+  ol { margin:0; padding-left:20px; } li { margin:4px 0; }
+  .btn { display:inline-block; background:var(--acc); color:#fff; border:0; border-radius:10px; padding:12px 22px; font:600 16px system-ui,sans-serif; cursor:pointer; text-decoration:none; }
+  .btn:disabled { opacity:.45; cursor:default; }
+  .btn.small { padding:7px 14px; font-size:14px; margin:8px 0; }
+  .btn.ghost { background:transparent; color:var(--acc); border:1px solid var(--line); }
+  .row { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  label { color:var(--dim); font-size:14px; display:flex; gap:8px; align-items:center; margin-top:14px; cursor:pointer; }
+  .status { margin-top:14px; min-height:1.5em; }
+  .status.ok { color:var(--ok); font-weight:600; } .status.err { color:var(--err); }
+  .bar { height:10px; background:#0b0d11; border-radius:6px; overflow:hidden; margin-top:12px; border:1px solid var(--line); }
+  #bar { height:100%; width:0; background:var(--acc); transition:width .2s; }
+  #pct { color:var(--dim); font-size:13px; }
+  #log { background:#0b0d11; color:#b8c0cc; border-radius:8px; padding:10px; font:12px/1.4 ui-monospace,Consolas,monospace; max-height:180px; overflow:auto; white-space:pre-wrap; margin-top:10px; }
+  #driver, #nosupport { border-color:#5a4a1f; background:#1f1b10; }
+  #driver ul { margin:6px 0; }
+  a { color:var(--acc); }
+  .foot { color:var(--dim); font-size:13px; text-align:center; margin-top:28px; }
+  details summary { cursor:pointer; color:var(--dim); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>SMARTPHONEMINI</h1>
+  <p class="sub">Nạp firmware cho mạch ES3C28P (ESP32-S3, 16 MB) ngay trên trình duyệt · phiên bản <b id="ver"></b></p>
+
+  <div class="card" id="nosupport" hidden>
+    <h2>Trình duyệt này không nạp được</h2>
+    Hãy mở trang bằng <b>Google Chrome</b> hoặc <b>Microsoft Edge</b> trên <b>máy tính</b> (Windows, macOS, Linux).
+    Firefox, Safari và điện thoại chưa hỗ trợ kết nối cổng USB.
+  </div>
+
+  <div class="card">
+    <h2>Cách nạp</h2>
+    <ol>
+      <li>Cắm mạch vào máy tính bằng cáp USB (cáp có truyền dữ liệu).</li>
+      <li>Bấm <b>Kết nối và nạp</b>, chọn cổng của mạch trong danh sách rồi bấm <b>Kết nối</b>.</li>
+      <li>Đợi khoảng 1-2 phút đến khi báo <b>Xong</b>. Không rút cáp trong lúc nạp.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <button class="btn" id="go">Kết nối và nạp</button>
+      <button class="btn ghost small" id="help">Không thấy cổng?</button>
+    </div>
+    <label><input type="checkbox" id="erase"> Xoá sạch toàn bộ trước khi nạp (lần đầu nạp, hoặc máy bị lỗi). Bỏ chọn khi cập nhật để giữ dữ liệu.</label>
+    <div id="progress" hidden>
+      <div class="bar"><div id="bar"></div></div>
+      <span id="pct">0%</span>
+    </div>
+    <div class="status" id="status"></div>
+    <details><summary>Chi tiết</summary><pre id="log"></pre></details>
+  </div>
+
+  <div class="card" id="driver" hidden></div>
+
+  <p class="foot">SMARTPHONEMINI © 2026 Xuan.NHT</p>
+</main>
+<script src="flasher.js"></script>
+</body>
+</html>

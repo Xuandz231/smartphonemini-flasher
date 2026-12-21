@@ -1,0 +1,5 @@
+Trang nap nay dung:
+- esptool-js (Espressif Systems) - Apache License 2.0 - https://github.com/espressif/esptool-js
+- spark-md5 - WTFPL / MIT - https://github.com/satazor/js-spark-md5
+- pako (qua esptool-js) - MIT - https://github.com/nodeca/pako
+Firmware SMARTPHONEMINI (c) 2026 Xuan.NHT.

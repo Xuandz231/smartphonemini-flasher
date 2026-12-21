@@ -2,8 +2,8 @@
  "versions": [
   {
    "id": "ban-rut-gon-v1-0-1-2612211126",
-   "name": "Bản rút gọn v1.0.1",
-   "note": "Thêm mục Ủng hộ tác giả trong Cài đặt.",
+   "name": "Bản rút gọn v1.0.0",
+   "note": "Bản phát hành đầu tiên: giao diện, app cơ bản, game, J2ME, YouTube, trợ lý giọng nói.",
    "kind": "lite",
    "ver": "1.0.1",
    "date": "21/12/2026",
@@ -11,18 +11,6 @@
    "file": "fw/d3826a3537ed.dat",
    "key": "27c713173cd2440f4b2146151ae0d12194514aa4299b1a598a70c5a2b5c7ebb7",
    "sha": "c752a84dd5e4c799fdd97e614ca140c3204cda76680b4d66314775a0cdc59ec7"
-  },
-  {
-   "id": "ban-rut-gon-v1-0-0-2612211040",
-   "name": "Bản rút gọn v1.0.0",
-   "note": "Bản phát hành đầu tiên: giao diện, app cơ bản, game, J2ME, YouTube, trợ lý giọng nói.",
-   "kind": "lite",
-   "ver": "1.0.0",
-   "date": "21/12/2026",
-   "size": 4281338,
-   "file": "fw/55975a63ff86.dat",
-   "key": "a5a6affa95daf98b1063eed64451ce91ba5014e9ad21397fbfa9cf64b58c9f15",
-   "sha": "826fe3f24000e2e84016180232ae05f01731e68fb681419f54e4c832ee31567f"
   }
  ]
 }

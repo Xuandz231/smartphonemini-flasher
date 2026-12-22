@@ -1,28 +1,28 @@
 {
  "versions": [
   {
-   "id": "ban-day-du-v1-0-0-2612211435",
-   "name": "Bản đầy đủ v1.0.0",
+   "id": "ban-day-du-v1-0-0-fix-loi-man-hinh-2612221127",
+   "name": "Bản đầy đủ v1.0.0 - fix lỗi màn hình",
    "note": "Hỗ trợ full tính năng đã được demo trên video, và sẽ được update dài dài cho mọi người.",
    "kind": "full",
    "ver": "1.0.1",
-   "date": "21/12/2026",
-   "size": 4507706,
-   "file": "fw/92d9f0dae78b.dat",
-   "key": "0c429ecf77b20babcd80e36bc562948be3f03bb4024b07e3c4ae8e45fd84194f",
-   "sha": "577299eb7c271417cf73559d996fc53a024c1d288c9957d5621b08636ccd9ae5"
+   "date": "22/12/2026",
+   "size": 4507738,
+   "file": "fw/42599738c64e.dat",
+   "key": "8e6b920732ea62684cb5ae902b25cbd23d3a5277720a6e73fcedb40ef72819be",
+   "sha": "75c708a3846ba329969544758e465fde6f01faf7b0413f545aa0ad17ea275129"
   },
   {
-   "id": "ban-rut-gon-v1-0-1-2612211126",
-   "name": "Bản rút gọn v1.0.0",
+   "id": "ban-rut-gon-v1-0-0-fix-loi-man-hinh-2612221127",
+   "name": "Bản rút gọn v1.0.0 - fix lỗi màn hình",
    "note": "Bản phát hành đầu tiên: giao diện, app cơ bản, game, J2ME, YouTube, trợ lý giọng nói.",
    "kind": "lite",
    "ver": "1.0.1",
-   "date": "21/12/2026",
-   "size": 4290682,
-   "file": "fw/d3826a3537ed.dat",
-   "key": "27c713173cd2440f4b2146151ae0d12194514aa4299b1a598a70c5a2b5c7ebb7",
-   "sha": "c752a84dd5e4c799fdd97e614ca140c3204cda76680b4d66314775a0cdc59ec7"
+   "date": "22/12/2026",
+   "size": 4290730,
+   "file": "fw/b1d10afe01c1.dat",
+   "key": "3fba1bfcba9cc3fc499bb2e196d56b5c594ec7880e0c00b82e8864289a9f91a1",
+   "sha": "7c1b156bef98e605c2cf651024a356ff3fc2103640a06364a495bbefe5ca81d4"
   }
  ]
 }
